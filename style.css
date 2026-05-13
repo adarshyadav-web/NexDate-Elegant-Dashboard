@@ -1,0 +1,73 @@
+:root {
+    --primary: #6366f1;
+    --bg: #f3f4f6;
+    --card-bg: #ffffff;
+    --text-dark: #1f2937;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--bg);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.date-card {
+    background: var(--card-bg);
+    width: 300px;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.day-header {
+    background: var(--primary);
+    color: white;
+    padding: 20px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.main-date {
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#date-num {
+    font-size: 6rem;
+    font-weight: 900;
+    line-height: 1;
+    color: var(--text-dark);
+}
+
+.month-year {
+    display: flex;
+    flex-direction: column;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: uppercase;
+}
+
+.time-footer {
+    padding: 20px;
+    background: #f9fafb;
+    border-top: 1px solid #f3f4f6;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--primary);
+    font-family: monospace;
+}
